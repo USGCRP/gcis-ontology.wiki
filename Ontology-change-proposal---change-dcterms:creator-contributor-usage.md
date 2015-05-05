@@ -17,7 +17,7 @@ dcterms:creator "Xiaogang Ma <max7@rpi.edu>; Curt Tilmes <curt.tilmes@nasa.gov>;
 dcterms:contributor "Jin Guang Zheng <zhengj3@rpi.edu>; Justin Goldstein <jgoldstein@usgcrp.gov>; Linyun Fu <ful2@rpi.edu>; Brian Duggan <bduggan@ucar.edu>; Patrick West <westp@rpi.edu>; Steve Aulenbach <saulenbach@usgcrp.gov>; Chengcong Du <duc2@rpi.edu>; Jun Xu <xuj6@rpi.edu>; Anusha Akkiraju <akkira@rpi.edu>" ;
 ```
 
-From my understanding these properties are object-properties (dc:creator is the corresponding datatype property)
+From my understanding these properties are object-properties (dc:creator/dc:contributor are the corresponding datatype properties)
 
 example from http://dublincore.org/documents/dc-rdf/
 
@@ -61,7 +61,7 @@ dcterms:creator [
 - low effort to update clients that use these properties in their current usage
 
 ## Describe alternatives considered
-none
+- change usage of dcterms:creator and dcterms:contributor to dc:creator and dc:contributor, respectively.  These properties are intended to be used as datatype properties.
 
 ## Related change proposals
 none

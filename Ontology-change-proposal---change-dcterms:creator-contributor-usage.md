@@ -61,7 +61,7 @@ dcterms:creator [
 - low effort to update clients that use these properties in their current usage
 
 ## Describe alternatives considered
-- change usage of dcterms:creator and dcterms:contributor to dc:creator and dc:contributor, respectively.  These properties are intended to be used as datatype properties.
+- change usage of dcterms:creator and dcterms:contributor to dc:creator and dc:contributor, respectively.  The dublin core elements properties are intended to be used as datatype properties.
 
 ## Related change proposals
 none

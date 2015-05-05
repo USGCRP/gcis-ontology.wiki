@@ -9,7 +9,7 @@ Change usage of dcterms:creator and dcterms:contributor properties to be as obje
 
 ## Background
 
-Currently the ontology is treating dcterms:creator or dcterms:contributor properties as datatype properties.
+Currently the ontology is treating dcterms:creator and dcterms:contributor properties as datatype properties.
 
 from [gcis.ttl](gcis.ttl):
 ```

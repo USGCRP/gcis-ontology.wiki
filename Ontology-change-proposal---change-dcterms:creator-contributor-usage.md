@@ -11,7 +11,7 @@ Change usage of dcterms:creator and dcterms:contributor properties to be as obje
 
 Currently the ontology is treating dcterms:creator and dcterms:contributor properties as datatype properties.
 
-from [gcis.ttl](gcis.ttl):
+from [gcis.ttl](https://github.com/USGCRP/gcis-ontology/blob/master/gcis.ttl):
 ```
 dcterms:creator "Xiaogang Ma <max7@rpi.edu>; Curt Tilmes <curt.tilmes@nasa.gov>; Peter Fox <foxp@rpi.edu>" ;
 dcterms:contributor "Jin Guang Zheng <zhengj3@rpi.edu>; Justin Goldstein <jgoldstein@usgcrp.gov>; Linyun Fu <ful2@rpi.edu>; Brian Duggan <bduggan@ucar.edu>; Patrick West <westp@rpi.edu>; Steve Aulenbach <saulenbach@usgcrp.gov>; Chengcong Du <duc2@rpi.edu>; Jun Xu <xuj6@rpi.edu>; Anusha Akkiraju <akkira@rpi.edu>" ;
